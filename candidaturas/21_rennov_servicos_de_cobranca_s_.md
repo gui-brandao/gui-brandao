@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/analista-de-ia-e-dados-rennov-servicos-de-cobranca-s-s-ltda-bvu3vfsh
 - **Local:** SP capital · modelo não informado · CLT
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_A_Automacao_IA.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): Catho: login ok e vaga aberta; currículo online da Catho atualizado; falta o ok do Guilherme para enviar
+- **Status:** Encerrada (2026-12-16): o link cai numa busca da Catho e a empresa não anuncia mais a vaga
 - **Atenção:** Empresa de cobrança; modelo de trabalho não informado.
 
 ## Dados do formulário

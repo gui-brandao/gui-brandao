@@ -15,8 +15,6 @@ Para continuar no app Claude para desktop (Windows) com o Claude in Chrome, abra
 7. Registre cada envio confirmado em `vagas.csv` (empresa, vaga, link, data, status = Candidatado). **Antes de enviar, confira se a vaga já está no `vagas.csv`**: nunca aplique duas vezes.
 
 ## Pendentes (precisam do Guilherme)
-- 01 Tecnobrasil, Analista Pleno de Automação, Integrações e IA: Catho: login ok e vaga aberta; currículo online da Catho atualizado; falta o ok do Guilherme para enviar.
-- 02 POLIMOLD, Analista de IA: Catho: login ok e vaga aberta; currículo online da Catho atualizado; falta o ok do Guilherme para enviar.
 - 07 Volvo Group, Process & Automation Analyst: Site da Volvo: exige criar conta (senha). Vaga temporária e presencial em Curitiba.
 - 08 THE DREAM, Desenvolvedor(a) Full-stack PL: Pandapé: o formulário pede CPF e data de nascimento.
 - 12 Voxcity Tecnologia, Desenvolvedor(a) Full Stack Júnior: Factorial: salário anunciado R$ 3.000–4.000 CLT, abaixo do mínimo de R$ 6.000; decidir se aplica.
@@ -25,8 +23,6 @@ Para continuar no app Claude para desktop (Windows) com o Claude in Chrome, abra
 - 17 ON SMART DIGITAL LTDA, Desenvolvedor(a) de agentes de ia: LinkedIn: vaga aberta (linkedin.com/jobs/view/4494453841), CLT, presencial na Berrini, salário a combinar; o arquivo orienta descartar se for presencial 5x em SP; decidir se aplica.
 - 18 Carreiras SoftExpert, Engenheiro(a) de Software Júnior (IA e Automação): possível repostagem da vaga SoftExpert já aplicada (gupy 12966996): atribuições e requisitos quase iguais; decidir se aplica. A Gupy também exige login (senha). Inscrições até 19/12/2026.
 - 20 WAKE UP TREINAMENTOS, Desenvolvedor(a) Back-end + AI Engineer Pleno (TypeScript / LLM / Python) - Híbrido SP: Catho: login ok e vaga aberta; currículo online da Catho atualizado; são 4 dias presenciais por semana, decidir se aplica.
-- 21 RENNOV SERVICOS DE COBRANCA S/S LTDA., Analista de IA e Dados: Catho: login ok e vaga aberta; currículo online da Catho atualizado; falta o ok do Guilherme para enviar.
 - 22 Cooperativa Central Ailos, Analista de relacionamento I - Foco em Agentes Conversacionais de IA, Chatbots e WhatsApp: Jobgether: exige criar conta (código por e-mail).
 - 24 starkmarketing, Desenvolvedor(a) Full-stack Pleno 100%Home office: Sólides: exige login ou cadastro (senha).
 - 25 BairesDev, Full Stack Developer - Python + JS - Remote Work | REF#307951: WhatJobs: o anúncio expirou (o link cai numa busca genérica) e não achei a vaga em outro site; precisa do link original.
-- 28 Q-MAX, Trainee em Processos e Controles Internos: Catho: login ok e vaga aberta; currículo online da Catho atualizado; falta o ok do Guilherme para enviar.
