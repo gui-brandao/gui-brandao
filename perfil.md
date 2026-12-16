@@ -104,6 +104,10 @@
 - Nas palavras dele: "tenho exp com python em automacoes de rotinas, scripts q leem arquivos, que fazem conversoes, apis conectadas com fast api".
 - Não declarou: Django, RAG, bancos vetoriais, LangChain, testes automatizados em Python. Não citar.
 
+## Inglês (E, 16/12/2026)
+- Intermediário: lê documentação técnica sem tradutor e escreve e-mails e mensagens.
+- Faz reunião ou entrevista em inglês; ainda tem alguma dificuldade na entrevista, mas topa fazer.
+- Vagas com "inglês intermediário" ou "avançado desejável": ok. Com "inglês fluente/avançado obrigatório" para conversação diária: risco; marcar e perguntar.
+
 ## Pendente (entrevista)
-- Nível real de inglês (lê? conversa? entrevista?)
 - Confirmar CNH B e viagens
