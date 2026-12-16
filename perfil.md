@@ -91,7 +91,14 @@
   - Regra prática: PJ ≈ 1,35 a 1,5 × o salário CLT equivalente.
 - Ao responder "pretensão salarial" em formulários: CLT R$ 6.000 (ou a faixa da vaga, se for maior); PJ R$ 9.000. Confirmar com o Guilherme antes do primeiro envio.
 
+## Filtros: aceita / não aceita (E, 16/12/2026)
+- ❌ Presencial 5x/semana em SP capital, **exceto** com salário ≥ R$ 8.000/mês.
+- ❌ Vendas / meta comercial: não tem experiência nem interesse.
+- ❌ Trabalho aos fins de semana.
+- ✅ Viagens: aceita com gosto.
+- ✅ Trainee: aceita.
+- ⭐ Setor de maior interesse: tecnologia.
+
 ## Pendente (entrevista)
-- O que não aceita
 - Nível real de Python e de inglês (lê? conversa? entrevista?)
 - Confirmar CNH B e viagens
