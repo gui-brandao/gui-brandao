@@ -1,0 +1,18 @@
+# Envio das candidaturas: instruções para a sessão no computador do Guilherme
+
+Para continuar no app Claude para desktop (Windows) com o Claude in Chrome, abra esta pasta do repositório (branch `claude/gracious-brown-31zlf1`) e peça: "Siga o ENVIO.md".
+
+## Regras (do Guilherme)
+1. Ordem: `candidaturas/01_...` até `28_...`. A 01 (Tecnobrasil) já está aprovada. Mostre-a preenchida antes de clicar em enviar; depois do ok dele, siga sozinho.
+2. Espere **1 minuto entre cada envio**.
+3. Use o currículo indicado em cada arquivo (`curriculos/*.pdf`) e a mensagem do arquivo. Ajuste o tamanho ao campo, sem acrescentar fatos.
+4. Responda perguntas do formulário **só com fatos do `perfil.md`**. Nunca invente experiência, número ou curso. Se não houver resposta no perfil, separe a pergunta para o Guilherme e passe para a próxima vaga.
+5. **Senha, CPF, código de verificação e captcha ("sou humano") ficam com o Guilherme:** anote a vaga em "Pendentes" abaixo e siga para a próxima.
+6. Dados fixos:
+   - Pretensão: CLT R$ 7.000 / PJ R$ 8.500. Faixas: CLT 6.500–8.000, PJ 7.000–9.000; se a faixa da vaga for maior, use a da vaga.
+   - Início: 30 dias.
+   - CNH B; aceita viagens e mudança para PR/SC.
+7. Registre cada envio confirmado em `vagas.csv` (empresa, vaga, link, data, status = Candidatado). **Antes de enviar, confira se a vaga já está no `vagas.csv`**: nunca aplique duas vezes.
+
+## Pendentes (precisam do Guilherme)
+- (vazio)
