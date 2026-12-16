@@ -79,8 +79,19 @@
 - SP capital: prefere remoto ou híbrido com poucos dias presenciais por semana.
 - Remoto (qualquer lugar): aceito.
 
+## Remuneração (E, 16/12/2026)
+- Hoje: R$ 4.500/mês (mora com a mãe).
+- **CLT:** mínimo de R$ 6.000 brutos/mês, ou mais conforme o mercado para a experiência dele.
+- **Mudança de cidade:** o salário precisa cobrir o custo de vida do novo lugar morando sozinho. Avaliar vaga por vaga (custo de vida da cidade e benefícios).
+- **PJ:** aceita, desde que compense a falta de férias, 13º, FGTS e benefícios. Cálculo de equivalência (estimativa, premissas abaixo):
+  - CLT R$ 6.000/mês por ano = 13 salários (78.000) + 1/3 de férias (2.000) + FGTS 8% (6.400) = **R$ 86.400/ano**.
+  - PJ trabalhando 11 meses (1 mês de folga sem receber), com ~6% de imposto (Simples Nacional, Anexo III com fator R) e ~R$ 3.000/ano de contador.
+  - **Sem repor benefícios:** PJ ≥ **R$ 8.000/mês**.
+  - **Repondo ~R$ 1.000/mês de benefícios** (VR/VA, plano de saúde; valor estimado, depende da vaga): PJ ≥ **R$ 9.000/mês**.
+  - Regra prática: PJ ≈ 1,35 a 1,5 × o salário CLT equivalente.
+- Ao responder "pretensão salarial" em formulários: CLT R$ 6.000 (ou a faixa da vaga, se for maior); PJ R$ 9.000. Confirmar com o Guilherme antes do primeiro envio.
+
 ## Pendente (entrevista)
-- Pretensão salarial (mínimo e ideal) e regime (CLT/PJ)
 - O que não aceita
 - Nível real de Python e de inglês (lê? conversa? entrevista?)
 - Confirmar CNH B e viagens
