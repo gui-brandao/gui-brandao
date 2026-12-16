@@ -72,8 +72,14 @@
 4. Analista de IA · Agentes, LLMs, Python, SQL e Automação
 5. Analista de Implementação e Integrações · APIs REST, CRM e Projetos Técnicos
 
+## Localização e modelo (E, 16/12/2026)
+- Mora em São Paulo – SP. Quer migrar para o Paraná ou Santa Catarina e está disposto a se mudar.
+- PR/SC: aceita (modelo a detalhar, ver pendências).
+- Grande ABC (São Caetano do Sul, Santo André e região): muito interesse.
+- SP capital: prefere remoto ou híbrido com poucos dias presenciais por semana.
+- Remoto (qualquer lugar): aceito.
+
 ## Pendente (entrevista)
-- Cidades aceitas e modelo de trabalho
 - Pretensão salarial (mínimo e ideal) e regime (CLT/PJ)
 - O que não aceita
 - Nível real de Python e de inglês (lê? conversa? entrevista?)
