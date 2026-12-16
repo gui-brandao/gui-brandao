@@ -35,5 +35,4 @@ Para continuar no app Claude para desktop (Windows) com o Claude in Chrome, abra
 - 24 starkmarketing, Desenvolvedor(a) Full-stack Pleno 100%Home office: Sólides: exige login ou cadastro (senha).
 - 25 BairesDev, Full Stack Developer - Python + JS - Remote Work | REF#307951: WhatJobs: o anúncio expirou (o link cai numa busca genérica) e não achei a vaga em outro site; precisa do link original.
 - 26 Nowpro Tech, Desenvolvedor full stack júnior: LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta.
-- 27 Union IT, Trainee em Gestão de Projetos de TI: InHire: questionário final respondido na aba aberta; falta confirmar o nível em Excel/Google Planilhas antes de enviar.
 - 28 Q-MAX, Trainee em Processos e Controles Internos: Catho: exige login ou cadastro (senha).
