@@ -3,8 +3,8 @@
 - **Link:** https://freehire.me/jobs/analista-de-relacionamento-i-foco-em-agentes-conversacionais-de-ia-chatbots-e-whatsapp-cooperativa-central-ailos-2qo6kffi
 - **Local:** Remoto
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_A_Automacao_IA.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): Jobgether: exige criar conta (código por e-mail)
-- **Atenção:** Nível I (inicial). Pede superior em Administração, Marketing, Comunicação ou Sistemas de Informação: ADS deve valer, mas confirme.
+- **Status:** Pendente – precisa do Guilherme (2026-12-16): aberta direto na Gupy (https://centralailos.gupy.io/jobs/12937661), até 20/12/2026; aguarda ok para enviar
+- **Atenção:** Nível I (inicial). A vaga na Gupy aceita superior em Tecnologia da Informação ou áreas correlatas: ADS atende.
 
 ## Dados do formulário
 - Pretensão: CLT R$ 7.000 · PJ R$ 8.500 (faixas: CLT 6.500–8.000, PJ 7.000–9.000; se a faixa da vaga for maior, usar a da vaga)
