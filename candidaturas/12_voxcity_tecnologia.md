@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/desenvolvedor-a-full-stack-junior-voxcity-tecnologia-ce6bzjl5
 - **Local:** Criciúma (SC) · modelo não informado
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_D_Desenvolvimento.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): Factorial: salário anunciado R$ 3.000–4.000 CLT, abaixo do mínimo de R$ 6.000; decidir se aplica
+- **Status:** Descartado (2026-12-16): salário anunciado de R$ 3.000–4.000 CLT, abaixo do mínimo
 - **Atenção:** Vaga júnior: o salário pode ficar abaixo de R$ 6.000. Confirmar na entrevista.
 
 ## Dados do formulário

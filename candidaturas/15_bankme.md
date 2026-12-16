@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/desenvolvedor-full-stack-bankme-r3oxa2dn
 - **Local:** Londrina (PR) · presencial
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_D_Desenvolvimento.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): WhatJobs: o anúncio expirou (o link cai numa busca genérica) e não achei a vaga em outro site; precisa do link original
+- **Status:** Descartado (2026-12-16): anúncio expirado
 - **Atenção:** Pede Node 'sólido' em produção; NestJS e filas são diferenciais.
 
 ## Dados do formulário

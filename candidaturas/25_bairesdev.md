@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/full-stack-developer-python-js-remote-work-ref-307951-bairesdev-mnphsckg
 - **Local:** Remoto · pagamento em USD ou BRL
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_D_Desenvolvimento.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): WhatJobs: o anúncio expirou (o link cai numa busca genérica) e não achei a vaga em outro site; precisa do link original
+- **Status:** Descartado (2026-12-16): anúncio expirado
 - **Atenção:** Pede 'good level of English': entrevista provavelmente em inglês.
 
 ## Dados do formulário
