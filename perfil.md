@@ -1,6 +1,6 @@
 # Perfil profissional: Guilherme Brandão
 
-> Diagnóstico em andamento. Cada fato tem fonte. Nada aqui é inventado.
+> Diagnóstico concluído em 16/12/2026. Cada fato tem fonte. Nada aqui é inventado.
 > Fontes: **CV** = os 5 currículos enviados em 16/12/2026 (Geral/Consultor, Inovação, Dev, IA, Implementação) · **GH** = README do GitHub · **PL** = planilha "Vagas abertas — Guilherme Brandão (dez 2026)" · **E** = entrevista.
 
 ## Contato (CV)
@@ -54,9 +54,9 @@
 ## Idiomas (CV)
 - Português nativo · Inglês intermediário
 
-## Outros (PL, a confirmar)
-- CNH B e disponibilidade para viajar (citado na planilha, vaga FI Group).
-- A planilha menciona "suas cidades preferidas" e tem uma aba só de PR e SC.
+## Outros (E, 16/12/2026)
+- CNH categoria B: confirmada.
+- Viagens: aceita com gosto.
 
 ## Lacunas conhecidas (PL, pelas vagas já analisadas)
 - Python de produção (FastAPI/Django), RAG/bancos vetoriais, LangChain, nuvem (AWS/Azure/GCP), CI/CD
@@ -109,5 +109,5 @@
 - Faz reunião ou entrevista em inglês; ainda tem alguma dificuldade na entrevista, mas topa fazer.
 - Vagas com "inglês intermediário" ou "avançado desejável": ok. Com "inglês fluente/avançado obrigatório" para conversação diária: risco; marcar e perguntar.
 
-## Pendente (entrevista)
-- Confirmar CNH B e viagens
+## Status
+- Diagnóstico concluído em 16/12/2026.
