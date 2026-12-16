@@ -99,6 +99,11 @@
 - ✅ Trainee: aceita.
 - ⭐ Setor de maior interesse: tecnologia.
 
+## Python (E, 16/12/2026)
+- Automação de rotinas; scripts que leem arquivos e fazem conversões; APIs conectadas com FastAPI.
+- Nas palavras dele: "tenho exp com python em automacoes de rotinas, scripts q leem arquivos, que fazem conversoes, apis conectadas com fast api".
+- Não declarou: Django, RAG, bancos vetoriais, LangChain, testes automatizados em Python. Não citar.
+
 ## Pendente (entrevista)
-- Nível real de Python e de inglês (lê? conversa? entrevista?)
+- Nível real de inglês (lê? conversa? entrevista?)
 - Confirmar CNH B e viagens
