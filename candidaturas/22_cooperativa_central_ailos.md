@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/analista-de-relacionamento-i-foco-em-agentes-conversacionais-de-ia-chatbots-e-whatsapp-cooperativa-central-ailos-2qo6kffi
 - **Local:** Remoto
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_A_Automacao_IA.pdf`
-- **Status:** texto pronto (não enviada)
+- **Status:** Pendente – precisa do Guilherme (2026-12-16): Jobgether: exige criar conta (código por e-mail)
 - **Atenção:** Nível I (inicial). Pede superior em Administração, Marketing, Comunicação ou Sistemas de Informação: ADS deve valer, mas confirme.
 
 ## Dados do formulário

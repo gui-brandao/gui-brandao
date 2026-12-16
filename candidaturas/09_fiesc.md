@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/03185-2026-desenvolvedor-full-stack-pleno-fiesc-4lzzuiow
 - **Local:** Florianópolis (SC) · presencial · R$ 7.919/mês
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_D_Desenvolvimento.pdf`
-- **Status:** texto pronto (não enviada)
+- **Status:** Encerrada (2026-12-16): site da FIESC informa inscrições encerradas (prazo até 08/12/2026)
 - **Atenção:** Processo com prova; descreva as experiências com clareza, como o anúncio pede.
 
 ## Dados do formulário

@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/desenvolvedor-a-full-stack-jr-the-dream-uil7lixs
 - **Local:** Curitiba (PR) · híbrido
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_D_Desenvolvimento.pdf`
-- **Status:** texto pronto (não enviada)
+- **Status:** Pendente – precisa do Guilherme (2026-12-16): Pandapé, mesmo portal da vaga PL (que pede CPF e data de nascimento); decidir se aplica também à JR, pois a orientação do arquivo é preferir a PL
 - **Atenção:** Júnior: salário pode ficar abaixo de R$ 6.000. Se for aplicar na The Dream, prefira a PL.
 
 ## Dados do formulário

@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/trainee-em-gestao-de-projetos-de-ti-union-it-fepkurcr
 - **Local:** SP capital · híbrido
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_B_Implementacao_CRM.pdf`
-- **Status:** texto pronto (não enviada)
+- **Status:** Pendente – precisa do Guilherme (2026-12-16): InHire: primeira etapa preenchida na aba aberta, aguardando o ok do Guilherme para continuar e enviar
 - **Atenção:** Salário de trainee não informado.
 
 ## Dados do formulário

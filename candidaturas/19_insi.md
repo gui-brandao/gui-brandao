@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/analista-de-requisitos-foco-em-ia-insi-u3gshhkf
 - **Local:** Remoto
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_B_Implementacao_CRM.pdf`
-- **Status:** texto pronto (não enviada)
+- **Status:** Encerrada (2026-12-16): anúncio expirado no WhatJobs e vaga ausente da página de carreiras da Insi
 - **Atenção:** Pede histórias de usuário e critérios de aceite; você tem requisitos, mas não esse formato.
 
 ## Dados do formulário
