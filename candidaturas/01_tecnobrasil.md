@@ -10,7 +10,7 @@
 - E-mail / telefone / LinkedIn / GitHub: os do perfil
 - Cidade: São Paulo – SP (Diadema fica próximo; sem necessidade de mudança)
 - Pretensão: CLT R$ 7.000 · PJ R$ 8.500 (faixas aceitas: CLT 6.500–8.000, PJ 7.000–9.000)
-- Disponibilidade para início: **a confirmar com você** (você está empregado atualmente)
+- Disponibilidade para início: 30 dias
 - CPF, senha, código de verificação e captcha: ficam com você
 
 ## Mensagem / "Por que você é a pessoa certa?" (≈ 900 caracteres)

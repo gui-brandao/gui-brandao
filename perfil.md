@@ -135,3 +135,5 @@
 
 ## Status
 - Diagnóstico concluído em 16/12/2026.
+
+- **Disponibilidade para início (E, 16/12/2026):** 30 dias.

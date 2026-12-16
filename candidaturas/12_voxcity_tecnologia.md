@@ -8,7 +8,7 @@
 
 ## Dados do formulário
 - Pretensão: CLT R$ 7.000 · PJ R$ 8.500 (faixas: CLT 6.500–8.000, PJ 7.000–9.000; se a faixa da vaga for maior, usar a da vaga)
-- Disponibilidade para início: a confirmar com você
+- Disponibilidade para início: 30 dias
 - CPF, senha, código e captcha: ficam com você
 
 ## Mensagem
