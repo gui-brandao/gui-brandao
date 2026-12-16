@@ -16,7 +16,6 @@ Para continuar no app Claude para desktop (Windows) com o Claude in Chrome, abra
 
 ## Pendentes (precisam do Guilherme)
 - 07 Volvo Group, Process & Automation Analyst: Site da Volvo: exige criar conta (senha). Vaga temporária e presencial em Curitiba.
-- 08 THE DREAM, Desenvolvedor(a) Full-stack PL: Pandapé: o formulário pede CPF e data de nascimento.
 - 12 Voxcity Tecnologia, Desenvolvedor(a) Full Stack Júnior: Factorial: salário anunciado R$ 3.000–4.000 CLT, abaixo do mínimo de R$ 6.000; decidir se aplica.
 - 14 THE DREAM, Desenvolvedor(a) Full-stack JR: Pandapé, mesmo portal da vaga PL (que pede CPF e data de nascimento); decidir se aplica também à JR, pois a orientação do arquivo é preferir a PL.
 - 15 Bankme., Desenvolvedor Full Stack: WhatJobs: o anúncio expirou (o link cai numa busca genérica) e não achei a vaga em outro site; precisa do link original.

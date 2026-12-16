@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/desenvolvedor-a-full-stack-pl-the-dream-ogf6ig7m
 - **Local:** Curitiba (PR) · híbrido
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_D_Desenvolvimento.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): Pandapé: o formulário pede CPF e data de nascimento
+- **Status:** Candidatado (2026-12-16): enviada pelo Guilherme, que viu a confirmação na tela
 - **Atenção:** Embeddings: você tem RAG sem banco vetorial; a vaga pede só noções.
 
 ## Dados do formulário
