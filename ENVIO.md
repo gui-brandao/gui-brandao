@@ -20,5 +20,4 @@ Para continuar no app Claude para desktop (Windows) com o Claude in Chrome, abra
 - 14 THE DREAM, Desenvolvedor(a) Full-stack JR: Pandapé, mesmo portal da vaga PL (que pede CPF e data de nascimento); decidir se aplica também à JR, pois a orientação do arquivo é preferir a PL.
 - 15 Bankme., Desenvolvedor Full Stack: WhatJobs: o anúncio expirou (o link cai numa busca genérica) e não achei a vaga em outro site; precisa do link original.
 - 17 ON SMART DIGITAL LTDA, Desenvolvedor(a) de agentes de ia: LinkedIn: vaga aberta (linkedin.com/jobs/view/4494453841), CLT, presencial na Berrini, salário a combinar; o arquivo orienta descartar se for presencial 5x em SP; decidir se aplica.
-- 24 starkmarketing, Desenvolvedor(a) Full-stack Pleno 100%Home office: Sólides: currículo e Profiler prontos. A vaga é afirmativa e pede uma declaração de concordância com os requisitos afirmativos antes de seguir; decidir se continua.
 - 25 BairesDev, Full Stack Developer - Python + JS - Remote Work | REF#307951: WhatJobs: o anúncio expirou (o link cai numa busca genérica) e não achei a vaga em outro site; precisa do link original.

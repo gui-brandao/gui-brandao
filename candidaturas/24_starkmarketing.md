@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/desenvolvedor-a-full-stack-pleno-100-home-office-starkmarketing-zi5lthn2
 - **Local:** Remoto
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_D_Desenvolvimento.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): currículo e Profiler prontos na Sólides; vaga afirmativa, com declaração a confirmar antes de seguir
+- **Status:** Candidatado (2026-12-16): enviada pela Sólides, pretensão de R$ 8.500 PJ; confirmação na tela
 - **Atenção:** Stack deles: NestJS, Bun, Redis/BullMQ, LangGraph.js; você não tem esses.
 
 ## Dados do formulário
