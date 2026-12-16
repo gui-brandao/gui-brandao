@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/analista-de-ia-polimold-s6wxbjzb
 - **Local:** ABC (São Bernardo) · presencial seg–sex 8h–17h30 · CLT
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_A_Automacao_IA.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): Catho: login ok e vaga aberta; falta atualizar o currículo online da Catho (está como Auxiliar Administrativo, até R$ 2.000) antes de enviar
+- **Status:** Pendente – precisa do Guilherme (2026-12-16): Catho: login ok e vaga aberta; currículo online da Catho atualizado; falta o ok do Guilherme para enviar
 - **Atenção:** Copilot Studio e Microsoft 365 aparecem como opções, não obrigatórios.
 
 ## Dados do formulário
