@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/desenvolvedor-full-stack-junior-nowpro-tech-jx42pwl3
 - **Local:** SP capital · modelo não informado
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_D_Desenvolvimento.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta
+- **Status:** Encerrada (2026-12-16): LinkedIn mostra "Não aceita mais candidaturas"
 - **Atenção:** Júnior: salário provavelmente abaixo de R$ 6.000.
 
 ## Dados do formulário
