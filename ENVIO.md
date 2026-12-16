@@ -21,6 +21,5 @@ Para continuar no app Claude para desktop (Windows) com o Claude in Chrome, abra
 - 15 Bankme., Desenvolvedor Full Stack: WhatJobs: o anúncio expirou (o link cai numa busca genérica) e não achei a vaga em outro site; precisa do link original.
 - 17 ON SMART DIGITAL LTDA, Desenvolvedor(a) de agentes de ia: LinkedIn: vaga aberta (linkedin.com/jobs/view/4494453841), CLT, presencial na Berrini, salário a combinar; o arquivo orienta descartar se for presencial 5x em SP; decidir se aplica.
 - 20 WAKE UP TREINAMENTOS, Desenvolvedor(a) Back-end + AI Engineer Pleno (TypeScript / LLM / Python) - Híbrido SP: Catho: login ok e vaga aberta; currículo online da Catho atualizado; são 4 dias presenciais por semana, decidir se aplica.
-- 22 Cooperativa Central Ailos, Analista de relacionamento I - Foco em Agentes Conversacionais de IA, Chatbots e WhatsApp: aberta direto na Gupy (centralailos.gupy.io/jobs/12937661), sem precisar da Jobgether; inscrições até 20/12/2026; aguarda ok para enviar.
 - 24 starkmarketing, Desenvolvedor(a) Full-stack Pleno 100%Home office: Sólides: exige login ou cadastro (senha).
 - 25 BairesDev, Full Stack Developer - Python + JS - Remote Work | REF#307951: WhatJobs: o anúncio expirou (o link cai numa busca genérica) e não achei a vaga em outro site; precisa do link original.
