@@ -15,4 +15,15 @@ Para continuar no app Claude para desktop (Windows) com o Claude in Chrome, abra
 7. Registre cada envio confirmado em `vagas.csv` (empresa, vaga, link, data, status = Candidatado). **Antes de enviar, confira se a vaga já está no `vagas.csv`**: nunca aplique duas vezes.
 
 ## Pendentes (precisam do Guilherme)
-- (vazio)
+- 01 Tecnobrasil, Analista Pleno de Automação, Integrações e IA: Catho: exige login ou cadastro (senha).
+- 02 POLIMOLD, Analista de IA: Catho: exige login ou cadastro (senha).
+- 03 Data Group, Analista de IA (Implantação): LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta.
+- 04 kalendae, Analista de IA Júnior/Pleno: Quickin: data de nascimento obrigatória, não está no perfil.md (demais campos preenchidos na aba aberta).
+- 05 Mercado Eletrônico, AI Forward Deployed Engineer: LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta.
+- 10 ColmeIA, Analista de Integrações / Chatbot Developer: LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta.
+- 16 Capgemini, Desenvolvedor/Desenvolvedora Full Stack + IA: LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta.
+- 20 WAKE UP TREINAMENTOS, Desenvolvedor(a) Back-end + AI Engineer Pleno (TypeScript / LLM / Python) - Híbrido SP: Catho: exige login ou cadastro (senha).
+- 21 RENNOV SERVICOS DE COBRANCA S/S LTDA., Analista de IA e Dados: Catho: exige login ou cadastro (senha).
+- 23 SIMPLES APS, Desenvolvedor full stack e Consultor de T. I.: LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta.
+- 26 Nowpro Tech, Desenvolvedor full stack júnior: LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta.
+- 28 Q-MAX, Trainee em Processos e Controles Internos: Catho: exige login ou cadastro (senha).

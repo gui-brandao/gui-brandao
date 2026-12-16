@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/desenvolvedor-desenvolvedora-full-stack-ia-capgemini-omarwbqe
 - **Local:** SP (modelo informado no processo)
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_D_Desenvolvimento.pdf`
-- **Status:** texto pronto (não enviada)
+- **Status:** Pendente – precisa do Guilherme (2026-12-16): LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta
 - **Atenção:** Pede construção de SDKs, que você não tem.
 
 ## Dados do formulário

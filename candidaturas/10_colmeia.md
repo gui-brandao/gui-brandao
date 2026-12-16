@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/analista-de-integracoes-chatbot-developer-colmeia-ywte5ege
 - **Local:** SP capital · híbrido
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_B_Implementacao_CRM.pdf`
-- **Status:** texto pronto (não enviada)
+- **Status:** Pendente – precisa do Guilherme (2026-12-16): LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta
 - **Atenção:** Jira é só desejável.
 
 ## Dados do formulário

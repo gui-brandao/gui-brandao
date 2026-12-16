@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/analista-de-ia-implantacao-data-group-fggyvlko
 - **Local:** SP capital · híbrido 2x/semana (Berrini)
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_A_Automacao_IA.pdf`
-- **Status:** texto pronto (não enviada)
+- **Status:** Pendente – precisa do Guilherme (2026-12-16): LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta
 - **Atenção:** Vaga do Data Omnis (Grupo Data). Diferente da vaga de Automação IA que você já aplicou.
 
 ## Dados do formulário

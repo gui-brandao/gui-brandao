@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/trainee-em-processos-e-controles-internos-q-max-62kb3hpa
 - **Local:** ABC (São Bernardo) · horário seg–qui 8h–18h, sex 8h–17h
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_B_Implementacao_CRM.pdf`
-- **Status:** texto pronto (não enviada)
+- **Status:** Pendente – precisa do Guilherme (2026-12-16): Catho: exige login ou cadastro (senha)
 - **Atenção:** Mais processos/controles do que tecnologia.
 
 ## Dados do formulário
