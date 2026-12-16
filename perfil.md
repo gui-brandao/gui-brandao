@@ -105,7 +105,7 @@
   - **Sem repor benefícios:** PJ ≥ **R$ 8.000/mês**.
   - **Repondo ~R$ 1.000/mês de benefícios** (VR/VA, plano de saúde; valor estimado, depende da vaga): PJ ≥ **R$ 9.000/mês**.
   - Regra prática: PJ ≈ 1,35 a 1,5 × o salário CLT equivalente.
-- Ao responder "pretensão salarial" em formulários: CLT R$ 6.000 (ou a faixa da vaga, se for maior); PJ R$ 9.000. Confirmar com o Guilherme antes do primeiro envio.
+- **Pretensão confirmada pelo Guilherme (16/12/2026):** CLT **R$ 6.500 a R$ 8.000**; PJ **R$ 7.000 a R$ 9.000**. Em formulário com campo único: CLT R$ 7.000 e PJ R$ 8.500 (meio da faixa); se a faixa da vaga for maior, usar a da vaga.
 
 ## Filtros: aceita / não aceita (E, 16/12/2026)
 - ❌ Presencial 5x/semana em SP capital, **exceto** com salário ≥ R$ 8.000/mês.
