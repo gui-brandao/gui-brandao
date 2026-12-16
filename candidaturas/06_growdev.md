@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/engenheiro-de-implantacao-de-ia-hibrido-em-sao-jose-sc-growdev-fryhqf63
 - **Local:** São José (SC) · híbrido
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_A_Automacao_IA.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): InHire: formulário todo preenchido na aba aberta, aguardando o ok do Guilherme para enviar
+- **Status:** Candidatado (2026-12-16): confirmação de envio vista na tela
 - **Atenção:** Nenhum requisito obrigatório faltando.
 
 ## Dados do formulário

@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/desenvolvedor-a-backend-jump-group-7oegdh2p
 - **Local:** Remoto
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_D_Desenvolvimento.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): InHire: formulário todo preenchido na aba aberta, aguardando o ok do Guilherme para enviar. Vaga júnior, PJ
+- **Status:** Candidatado (2026-12-16): confirmação de envio vista na tela
 - **Atenção:** Candidatura pelo portal da Jump (inhire).
 
 ## Dados do formulário

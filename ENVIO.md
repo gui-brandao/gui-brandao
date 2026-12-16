@@ -18,14 +18,11 @@ Para continuar no app Claude para desktop (Windows) com o Claude in Chrome, abra
 - 01 Tecnobrasil, Analista Pleno de Automação, Integrações e IA: Catho: exige login ou cadastro (senha).
 - 02 POLIMOLD, Analista de IA: Catho: exige login ou cadastro (senha).
 - 03 Data Group, Analista de IA (Implantação): LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta.
-- 04 kalendae, Analista de IA Júnior/Pleno: Quickin: formulário todo preenchido na aba aberta, aguardando o ok do Guilherme para enviar.
 - 05 Mercado Eletrônico, AI Forward Deployed Engineer: LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta.
-- 06 Growdev, Engenheiro de Implantação de IA - Híbrido em São José/SC: InHire: formulário todo preenchido na aba aberta, aguardando o ok do Guilherme para enviar.
 - 07 Volvo Group, Process & Automation Analyst: Site da Volvo: exige criar conta (senha). Vaga temporária e presencial em Curitiba.
 - 08 THE DREAM, Desenvolvedor(a) Full-stack PL: Pandapé: o formulário pede CPF e data de nascimento.
 - 10 ColmeIA, Analista de Integrações / Chatbot Developer: LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta.
 - 12 Voxcity Tecnologia, Desenvolvedor(a) Full Stack Júnior: Factorial: salário anunciado R$ 3.000–4.000 CLT, abaixo do mínimo de R$ 6.000; decidir se aplica.
-- 13 Jump Group, Desenvolvedor(a) Backend: InHire: formulário todo preenchido na aba aberta, aguardando o ok do Guilherme para enviar. Vaga júnior, PJ.
 - 14 THE DREAM, Desenvolvedor(a) Full-stack JR: Pandapé, mesmo portal da vaga PL (que pede CPF e data de nascimento); decidir se aplica também à JR, pois a orientação do arquivo é preferir a PL.
 - 15 Bankme., Desenvolvedor Full Stack: WhatJobs: o anúncio expirou (o link cai numa busca genérica) e não achei a vaga em outro site; precisa do link original.
 - 16 Capgemini, Desenvolvedor/Desenvolvedora Full Stack + IA: LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta.
@@ -38,5 +35,5 @@ Para continuar no app Claude para desktop (Windows) com o Claude in Chrome, abra
 - 24 starkmarketing, Desenvolvedor(a) Full-stack Pleno 100%Home office: Sólides: exige login ou cadastro (senha).
 - 25 BairesDev, Full Stack Developer - Python + JS - Remote Work | REF#307951: WhatJobs: o anúncio expirou (o link cai numa busca genérica) e não achei a vaga em outro site; precisa do link original.
 - 26 Nowpro Tech, Desenvolvedor full stack júnior: LinkedIn: sem login no Chrome; o link abre 'Page not found', então não dá para saber se a vaga segue aberta.
-- 27 Union IT, Trainee em Gestão de Projetos de TI: InHire: primeira etapa preenchida na aba aberta, aguardando o ok do Guilherme para continuar e enviar.
+- 27 Union IT, Trainee em Gestão de Projetos de TI: InHire: questionário final respondido na aba aberta; falta confirmar o nível em Excel/Google Planilhas antes de enviar.
 - 28 Q-MAX, Trainee em Processos e Controles Internos: Catho: exige login ou cadastro (senha).

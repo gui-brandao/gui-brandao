@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/analista-de-ia-junior-pleno-kalendae-mgxmddfj
 - **Local:** SP capital · híbrido
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_A_Automacao_IA.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): Quickin: formulário todo preenchido na aba aberta, aguardando o ok do Guilherme para enviar
+- **Status:** Candidatado (2026-12-16): confirmação de envio vista na tela
 - **Atenção:** Nenhum requisito faltando.
 
 ## Dados do formulário
