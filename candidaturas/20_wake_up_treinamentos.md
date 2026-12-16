@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/desenvolvedor-a-back-end-ai-engineer-pleno-typescript-llm-python-hibrido-sp-wake-up-treinamentos-27zojlwp
 - **Local:** SP capital · híbrido · PJ R$ 8.000
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_D_Desenvolvimento.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): Catho: exige login ou cadastro (senha)
+- **Status:** Pendente – precisa do Guilherme (2026-12-16): Catho: login ok e vaga aberta; falta atualizar o currículo online da Catho (está como Auxiliar Administrativo, até R$ 2.000) antes de enviar
 - **Atenção:** R$ 8.000 PJ está abaixo dos seus R$ 9.000 com benefícios. Também pede CI/CD e NoSQL.
 
 ## Dados do formulário

@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/analista-pleno-de-automacao-integracoes-e-ia-tecnobrasil-p5rym4bb
 - **Local:** Diadema (ABC) · CLT ou PJ
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_A_Automacao_IA.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): Catho: exige login ou cadastro (senha)
+- **Status:** Pendente – precisa do Guilherme (2026-12-16): Catho: login ok e vaga aberta; falta atualizar o currículo online da Catho (está como Auxiliar Administrativo, até R$ 2.000) antes de enviar
 
 ## Dados do formulário
 - Nome: Guilherme Brandão
