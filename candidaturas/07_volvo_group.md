@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/process-automation-analyst-volvo-group-ubznq5jb
 - **Local:** Curitiba (PR) · modelo não informado
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_A_Automacao_IA.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): Site da Volvo: exige criar conta (senha). Vaga temporária e presencial em Curitiba
+- **Status:** Descartado (2026-12-16): vaga temporária e presencial em Curitiba
 - **Atenção:** BPMN/Lean citados; setor financeiro é só diferencial.
 
 ## Dados do formulário

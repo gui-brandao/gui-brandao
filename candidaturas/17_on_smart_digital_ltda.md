@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/desenvolvedor-a-de-agentes-de-ia-on-smart-digital-ltda-ib3ldinv
 - **Local:** SP · modelo não informado
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_A_Automacao_IA.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): LinkedIn: vaga aberta (linkedin.com/jobs/view/4494453841), CLT, presencial na Berrini, salário a combinar; o arquivo orienta descartar se for presencial 5x em SP; decidir se aplica
+- **Status:** Descartado (2026-12-16): presencial na Berrini, salário a combinar
 - **Atenção:** Modelo de trabalho não informado: se for presencial 5x em SP, cai fora.
 
 ## Dados do formulário

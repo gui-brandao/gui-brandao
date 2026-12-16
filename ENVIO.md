@@ -15,5 +15,4 @@ Para continuar no app Claude para desktop (Windows) com o Claude in Chrome, abra
 7. Registre cada envio confirmado em `vagas.csv` (empresa, vaga, link, data, status = Candidatado). **Antes de enviar, confira se a vaga já está no `vagas.csv`**: nunca aplique duas vezes.
 
 ## Pendentes (precisam do Guilherme)
-- 07 Volvo Group, Process & Automation Analyst: Site da Volvo: exige criar conta (senha). Vaga temporária e presencial em Curitiba.
-- 17 ON SMART DIGITAL LTDA, Desenvolvedor(a) de agentes de ia: LinkedIn: vaga aberta (linkedin.com/jobs/view/4494453841), CLT, presencial na Berrini, salário a combinar; o arquivo orienta descartar se for presencial 5x em SP; decidir se aplica.
+Nenhuma.
