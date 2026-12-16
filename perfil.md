@@ -102,12 +102,20 @@
 ## Python (E, 16/12/2026)
 - Automação de rotinas; scripts que leem arquivos e fazem conversões; APIs conectadas com FastAPI.
 - Nas palavras dele: "tenho exp com python em automacoes de rotinas, scripts q leem arquivos, que fazem conversoes, apis conectadas com fast api".
-- Não declarou: Django, RAG, bancos vetoriais, LangChain, testes automatizados em Python. Não citar.
+- RAG: declarou ter um projeto desenvolvido com RAG (E, 16/12/2026). Detalhes pendentes: nome, o que faz, stack.
+- Não declarou: Django, LangChain, testes automatizados em Python. Não citar.
 
 ## Inglês (E, 16/12/2026)
 - Intermediário: lê documentação técnica sem tradutor e escreve e-mails e mensagens.
 - Faz reunião ou entrevista em inglês; ainda tem alguma dificuldade na entrevista, mas topa fazer.
 - Vagas com "inglês intermediário" ou "avançado desejável": ok. Com "inglês fluente/avançado obrigatório" para conversação diária: risco; marcar e perguntar.
+
+## Cargos aprovados (E, 16/12/2026)
+- A. Automação e IA: (1) Analista de Automação / Automação com IA · Automation Analyst / AI Automation Analyst; (2) Analista de IA Jr / Engenheiro(a) de IA Jr (Agentes) · AI Analyst / Junior AI Engineer
+- B. Implementação e CRM: (3) Analista de Implementação / Integrações · Implementation / Integration Analyst / Onboarding Specialist; (4) Analista / Consultor(a) de CRM operacional · CRM Analyst / CRM Consultant / Zoho-Salesforce Administrator
+- C. Inovação e Fomento: (5) Analista de Inovação · Innovation (Program) Analyst; (6) Consultor(a) Jr de Fomento / Incentivos · Junior Grants / R&D Incentives Consultant
+- D. Desenvolvimento: (7) Dev Full-Stack / Back-end Jr-Pleno (JS/Node, React) · Junior/Mid Full-Stack / Node.js Developer
+- Nível: júnior a pleno; trainee aceito.
 
 ## Status
 - Diagnóstico concluído em 16/12/2026.
