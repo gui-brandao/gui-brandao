@@ -38,6 +38,22 @@
 - Dashboard financeiro: HTML + Chart.js (CV).
 - No GitHub (GH): Agente de Fomento, MoneyX (FINBOT), Ponto Digital Sync8 (Next.js + Prisma), Portal de Editais, Jornada de Incubação, Painel Consolidado de Indicadores. Em desenvolvimento: plataforma de leads B2B, API de dados do INPI.
 
+## Agente de Fomento AI (verificado no código: repo gui-brandao/mentor-fomento-ai, último commit 30/10/2026; deploy na Vercel)
+- **Stack:** Next.js 16 (App Router), React 19, TypeScript, Tailwind 4, Zod, unpdf (PDF), mammoth (DOCX), react-markdown, Vitest (testes unitários).
+- **LLMs:** cadeia de fallback Gemini → Cerebras → Groq (API compatível com OpenAI) e modo determinístico sem IA.
+- **Recuperação + geração (RAG sem banco vetorial):**
+  - Coleta editais de fontes oficiais (Finep via API, FAPESP, CNPq, BNDES) para um cache local (26 editais no repositório).
+  - Ranqueia por score ponderado (setor, estágio, tipo de recurso, faixa de valor, aderência estratégica).
+  - Envia ao LLM só o contexto recuperado e exige citação literal do edital.
+- **Documentos:** análise de aderência de 1 a 10 PDFs de edital contra o perfil ou documento do projeto (PDF/DOCX); corte por relevância de palavra-chave; pontuação de 0 a 100 e veredito.
+- **Modo Proposta (9 tarefas):** a IA escreve blocos de cálculo e de campo, e um parser próprio (sem eval) faz as contas e a contagem de caracteres.
+- **Perfil:** extração de 19 campos estruturados de texto livre ou documento, marcando contradições.
+- **Segurança:** login com cookie HMAC, rate limit, endpoints administrativos com token.
+- **NÃO encontrado no código (não citar sem confirmação):**
+  - Embeddings ou banco vetorial.
+  - Atualização automática agendada: o refresh é um endpoint administrativo chamado manualmente e não há cron no repositório.
+  - Aprendizado com as conversas: o feedback vai para logs/webhook e os perfis ficam no localStorage.
+
 ## Competências declaradas (CV/GH)
 - Linguagens: JavaScript (ES6+), TypeScript (GH), Node.js, PHP, Python (scripts, JSON, HTTP), SQL (PostgreSQL/Supabase, MySQL)
 - Front: React, Next.js, Vue.js, HTML5, CSS3, Tailwind
@@ -102,7 +118,7 @@
 ## Python (E, 16/12/2026)
 - Automação de rotinas; scripts que leem arquivos e fazem conversões; APIs conectadas com FastAPI.
 - Nas palavras dele: "tenho exp com python em automacoes de rotinas, scripts q leem arquivos, que fazem conversoes, apis conectadas com fast api".
-- RAG: declarou ter um projeto desenvolvido com RAG (E, 16/12/2026). Detalhes pendentes: nome, o que faz, stack.
+- RAG: declarou o projeto Agente de Fomento AI como RAG (E). Verificado no código (repo gui-brandao/mentor-fomento-ai, ver seção Agente de Fomento).
 - Não declarou: Django, LangChain, testes automatizados em Python. Não citar.
 
 ## Inglês (E, 16/12/2026)
