@@ -3,7 +3,7 @@
 - **Link:** https://freehire.me/jobs/engenheiro-a-de-software-junior-ia-e-automacao-carreiras-softexpert-2px3o7ck
 - **Local:** Remoto
 - **Currículo:** `curriculos/Guilherme_Brandao_CV_A_Automacao_IA.pdf`
-- **Status:** Pendente – precisa do Guilherme (2026-12-16): possível repostagem da vaga SoftExpert já aplicada (gupy 12966996): atribuições e requisitos quase iguais; decidir se aplica. A Gupy também exige login (senha). Inscrições até 19/12/2026
+- **Status:** Candidatado (2026-12-16): Gupy (vaga 12954743) mostrou "Candidatura finalizada!"
 - **Atenção:** Vaga diferente da SoftExpert que você já aplicou. Salário júnior.
 
 ## Dados do formulário

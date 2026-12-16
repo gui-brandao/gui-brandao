@@ -20,7 +20,6 @@ Para continuar no app Claude para desktop (Windows) com o Claude in Chrome, abra
 - 14 THE DREAM, Desenvolvedor(a) Full-stack JR: Pandapé, mesmo portal da vaga PL (que pede CPF e data de nascimento); decidir se aplica também à JR, pois a orientação do arquivo é preferir a PL.
 - 15 Bankme., Desenvolvedor Full Stack: WhatJobs: o anúncio expirou (o link cai numa busca genérica) e não achei a vaga em outro site; precisa do link original.
 - 17 ON SMART DIGITAL LTDA, Desenvolvedor(a) de agentes de ia: LinkedIn: vaga aberta (linkedin.com/jobs/view/4494453841), CLT, presencial na Berrini, salário a combinar; o arquivo orienta descartar se for presencial 5x em SP; decidir se aplica.
-- 18 Carreiras SoftExpert, Engenheiro(a) de Software Júnior (IA e Automação): possível repostagem da vaga SoftExpert já aplicada (gupy 12966996): atribuições e requisitos quase iguais; decidir se aplica. A Gupy também exige login (senha). Inscrições até 19/12/2026.
 - 20 WAKE UP TREINAMENTOS, Desenvolvedor(a) Back-end + AI Engineer Pleno (TypeScript / LLM / Python) - Híbrido SP: Catho: login ok e vaga aberta; currículo online da Catho atualizado; são 4 dias presenciais por semana, decidir se aplica.
 - 22 Cooperativa Central Ailos, Analista de relacionamento I - Foco em Agentes Conversacionais de IA, Chatbots e WhatsApp: Jobgether: exige criar conta (código por e-mail).
 - 24 starkmarketing, Desenvolvedor(a) Full-stack Pleno 100%Home office: Sólides: exige login ou cadastro (senha).
